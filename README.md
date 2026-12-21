@@ -72,9 +72,6 @@ skills/low-bandwidth-app-dev/
 └── scripts/        Report checker
 ```
 
-## Status
-
-Experimental. The report checker was tested with PowerShell 7 on Linux. Not yet tested with Windows PowerShell 5.1, on macOS, or with an agent on a real project.
 
 ## License
 
